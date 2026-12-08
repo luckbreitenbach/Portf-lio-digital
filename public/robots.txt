@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portf-lio-digital.fluxodireto.workers.dev/sitemap.xml
