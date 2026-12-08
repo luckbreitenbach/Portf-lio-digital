@@ -20,12 +20,9 @@ export const projects = [
   },
   {
     title: 'Nota Certa',
-    description:
-      'Sistema de visualização de notas que padroniza diferentes formatos de avaliação.',
+    description: 'Sistema de visualização de notas que padroniza diferentes formatos de avaliação.',
     stack: ['TypeScript', 'CSS'],
-    links: [
-      { label: 'Ver repositório', href: 'https://github.com/luckbreitenbach/Notacerta-FAD' },
-    ],
+    links: [{ label: 'Ver repositório', href: 'https://github.com/luckbreitenbach/Notacerta-FAD' }],
   },
 ];
 
@@ -57,4 +54,3 @@ export const technologies = [
     ],
   },
 ];
-

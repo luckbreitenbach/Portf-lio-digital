@@ -12,7 +12,10 @@ export function Experience() {
             <div>
               <p className="timeline-period">Em andamento</p>
               <h3>Análise e Desenvolvimento de Sistemas</h3>
-              <p>Formação voltada ao desenvolvimento de software, fundamentos da computação e resolução de problemas.</p>
+              <p>
+                Formação voltada ao desenvolvimento de software, fundamentos da computação e
+                resolução de problemas.
+              </p>
             </div>
           </article>
           <article className="timeline-item">
@@ -20,7 +23,10 @@ export function Experience() {
             <div>
               <p className="timeline-period">Constante</p>
               <h3>Desenvolvimento de projetos</h3>
-              <p>Prática contínua com aplicações web, interfaces responsivas e integrações entre frontend e backend.</p>
+              <p>
+                Prática contínua com aplicações web, interfaces responsivas e integrações entre
+                frontend e backend.
+              </p>
             </div>
           </article>
         </div>

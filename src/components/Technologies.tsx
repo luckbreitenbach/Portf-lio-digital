@@ -15,7 +15,9 @@ export function Technologies() {
               <div className="tech-list">
                 {group.items.map((tech) => (
                   <div className="tech-item" key={tech.name}>
-                    <span className="tech-icon" aria-hidden="true">{tech.icon}</span>
+                    <span className="tech-icon" aria-hidden="true">
+                      {tech.icon}
+                    </span>
                     <span>{tech.name}</span>
                   </div>
                 ))}

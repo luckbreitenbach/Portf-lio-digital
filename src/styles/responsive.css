@@ -1,0 +1,91 @@
+@media (max-width: 860px) {
+  .container {
+    width: min(100% - 32px, 1120px);
+  }
+  .nav-links {
+    display: none;
+  }
+  .brand strong {
+    display: none;
+  }
+  .hero {
+    min-height: auto;
+  }
+  .hero-grid,
+  .about-grid,
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+  .hero-grid {
+    gap: 46px;
+    padding: 64px 0;
+  }
+  .hero h1 {
+    font-size: clamp(2.8rem, 14vw, 5rem);
+  }
+  .hero-code {
+    width: 100%;
+  }
+  .section {
+    padding: 72px 0;
+  }
+  .project-grid,
+  .technology-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-grid {
+    gap: 28px;
+  }
+  .about-copy {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    padding: 28px 0 0;
+  }
+  .contact-box {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 520px) {
+  .topbar,
+  .nav {
+    height: 64px;
+  }
+  .hero-grid {
+    padding: 48px 0;
+  }
+  .cta-row {
+    flex-direction: column;
+  }
+  .btn {
+    width: 100%;
+  }
+  .code-window pre {
+    padding: 20px 16px;
+  }
+  .section-heading {
+    display: block;
+  }
+  .tech-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact-links a {
+    grid-template-columns: 82px 1fr;
+  }
+  footer .container {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn,
+  .contact-links a {
+    transition: none;
+  }
+}

@@ -8,12 +8,12 @@ export function About() {
         </div>
         <div className="about-copy">
           <p>
-            Trabalho com <strong>JavaScript, TypeScript, React e Java</strong>,
-            construindo interfaces modernas e fortalecendo minha base em desenvolvimento.
+            Trabalho com <strong>JavaScript, TypeScript, React e Java</strong>, construindo
+            interfaces modernas e fortalecendo minha base em desenvolvimento.
           </p>
           <p>
-            Atualmente estudo <strong>Análise e Desenvolvimento de Sistemas</strong> e
-            aprofundo conhecimentos em desenvolvimento web, arquitetura de software e boas práticas.
+            Atualmente estudo <strong>Análise e Desenvolvimento de Sistemas</strong> e aprofundo
+            conhecimentos em desenvolvimento web, arquitetura de software e boas práticas.
           </p>
           <p>
             Busco uma oportunidade para contribuir com projetos reais, evoluir em equipe e

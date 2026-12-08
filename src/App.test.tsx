@@ -6,7 +6,9 @@ import { projects, technologies } from './data/portfolio';
 describe('App', () => {
   it('renderiza nome, projetos e contato', () => {
     render(<App />);
-    expect(screen.getByRole('heading', { name: /Lucas de Medeiros Breitenbach/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: /Lucas de Medeiros Breitenbach/i }),
+    ).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Projetos em destaque/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /GitHub/i })).toHaveAttribute(
       'href',

@@ -27,11 +27,21 @@ export function Header() {
           className={menuOpen ? 'nav-links open' : 'nav-links'}
           aria-label="Navegação principal"
         >
-          <a href="#projetos" onClick={() => setMenuOpen(false)}>Projetos</a>
-          <a href="#tecnologias" onClick={() => setMenuOpen(false)}>Tecnologias</a>
-          <a href="#sobre" onClick={() => setMenuOpen(false)}>Sobre</a>
-          <a href="#experiencia" onClick={() => setMenuOpen(false)}>Experiência</a>
-          <a href="#contato" onClick={() => setMenuOpen(false)}>Contato</a>
+          <a href="#projetos" onClick={() => setMenuOpen(false)}>
+            Projetos
+          </a>
+          <a href="#tecnologias" onClick={() => setMenuOpen(false)}>
+            Tecnologias
+          </a>
+          <a href="#sobre" onClick={() => setMenuOpen(false)}>
+            Sobre
+          </a>
+          <a href="#experiencia" onClick={() => setMenuOpen(false)}>
+            Experiência
+          </a>
+          <a href="#contato" onClick={() => setMenuOpen(false)}>
+            Contato
+          </a>
         </nav>
         <button
           className="menu-toggle"
