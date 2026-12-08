@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
 
 # Build output
 dist/
@@ -15,3 +14,7 @@ dist/
 # Environment
 .env
 .env.local
+
+# Generated Vite config output
+vite.config.js
+vite.config.d.ts

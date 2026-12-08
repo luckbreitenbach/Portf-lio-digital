@@ -60,11 +60,19 @@ const technologies = [
   },
 ];
 
+function getInitialTheme(): 'dark' | 'light' {
+  const savedTheme = window.localStorage.getItem('theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') return savedTheme;
+  return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+}
+
 function App() {
-  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
+  const [theme, setTheme] = useState<'dark' | 'light'>(getInitialTheme);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
+    window.localStorage.setItem('theme', theme);
   }, [theme]);
 
   return (
@@ -75,13 +83,27 @@ function App() {
             <span>LB</span>
             <strong>Lucas Breitenbach</strong>
           </a>
-          <nav aria-label="Navegação principal">
-            <a href="#projetos">Projetos</a>
-            <a href="#tecnologias">Tecnologias</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#experiencia">Experiência</a>
-            <a href="#contato">Contato</a>
+          <nav
+            id="navegacao-principal"
+            className={menuOpen ? 'nav-links open' : 'nav-links'}
+            aria-label="Navegação principal"
+          >
+            <a href="#projetos" onClick={() => setMenuOpen(false)}>Projetos</a>
+            <a href="#tecnologias" onClick={() => setMenuOpen(false)}>Tecnologias</a>
+            <a href="#sobre" onClick={() => setMenuOpen(false)}>Sobre</a>
+            <a href="#experiencia" onClick={() => setMenuOpen(false)}>Experiência</a>
+            <a href="#contato" onClick={() => setMenuOpen(false)}>Contato</a>
           </nav>
+          <button
+            className="menu-toggle"
+            type="button"
+            onClick={() => setMenuOpen((current) => !current)}
+            aria-expanded={menuOpen}
+            aria-controls="navegacao-principal"
+            aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
+          >
+            <span aria-hidden="true">{menuOpen ? '×' : '☰'}</span>
+          </button>
           <button
             className="theme-toggle"
             type="button"
